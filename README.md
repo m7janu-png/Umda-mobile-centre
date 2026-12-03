@@ -1,1 +1,0 @@
-# Umda-mobile-centre
